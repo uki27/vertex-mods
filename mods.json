@@ -1,2 +1,7 @@
-[]
-
+[
+  {
+    "name": "logarithmicspiralbiome-forge-1.20.1-1.0.1.jar",
+    "url": "https://github.com/uki27/vertex-mods/releases/download/v1.0/logarithmicspiralbiome-forge-1.20.1-1.0.1.jar",
+    "sha256": "d30f6b8b025132eb3c9d63236608d43106763f71658bfdb2b5a27c180393b5fd"
+  }
+]
