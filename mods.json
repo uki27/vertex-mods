@@ -2,7 +2,7 @@
   "mods": [
     {
       "name": "fancymenu_forge_3.9.14_MC_1.20.1 (1).jar",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu_forge_3.9.14_MC_1.20.1%20%281%29.jar",
+      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu_forge_3.9.14_MC_1.20.1_%281%29.jar",
       "sha256": "2d14bc9b0cb32e5e3f2f9661add8a78762f2b29df3fbb6db7412675786e76f16"
     },
     {
@@ -18,130 +18,15 @@
   ],
   "configs": [
     {
-      "name": "fancymenu/custom_gui_screens.txt",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__custom_gui_screens.txt",
-      "sha256": "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
-    },
-    {
-      "name": "fancymenu/customizablemenus.txt",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__customizablemenus.txt",
-      "sha256": "9f69015b0b8fc35df66636b6753147005368f3eb5ac615eab0922bf1896ce046"
-    },
-    {
-      "name": "fancymenu/legacy_checklist.txt",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__legacy_checklist.txt",
-      "sha256": "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
-    },
-    {
-      "name": "fancymenu/options.txt",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__options.txt",
-      "sha256": "65583058f3a827c6ac0c793d87714bf7f4e7bbb2b7f2a4470d2a66e6caddfbb5"
-    },
-    {
-      "name": "fancymenu/user_variables.db",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__user_variables.db",
-      "sha256": "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
-    },
-    {
-      "name": "fancymenu/assets/2026-10-23_12.20.30.png",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__assets__2026-10-23_12.20.30.png",
-      "sha256": "ba9c09775b75bd201090864700d953326a9a2c0b56ea0ec88bc75016332bb5f7"
-    },
-    {
-      "name": "fancymenu/assets/76cc8e73386fd76.wav",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__assets__76cc8e73386fd76.wav",
-      "sha256": "8dceb0057b61ac9fd793c3ec6c2b5941e221d7a7505fe39890bdfc8713f391ff"
-    },
-    {
-      "name": "fancymenu/assets/minecraft_title18.png",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__assets__minecraft_title18.png",
-      "sha256": "5c728f1b630fcbc1c8a17096dfad6bc7181d249b58dcd59b1a7d769fbc910249"
-    },
-    {
-      "name": "fancymenu/assets/minecraft_title19.png",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__assets__minecraft_title19.png",
-      "sha256": "8c2608fec3d712df29ed5ddc8a2b7cc96a6550b04450d776cd07148a6e7c7116"
-    },
-    {
-      "name": "fancymenu/assets/panorama2026-10-23_12.42.28.png",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__assets__panorama2026-10-23_12.42.28.png",
-      "sha256": "5fc6497cf1aae5315c13a14bf42828657a848ee99901001446cb693aca4ec9a8"
-    },
-    {
-      "name": "fancymenu/customization/drippy_loading_overlay_layout.txt",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__customization__drippy_loading_overlay_layout.txt",
-      "sha256": "02e30bfaedc914bb9bbb76b77ce749f71cb25acb57a4e01d31d36a22f01ef96a"
-    },
-    {
-      "name": "fancymenu/customization/join_multiplayer_screen_layout.txt",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__customization__join_multiplayer_screen_layout.txt",
-      "sha256": "af1d4c732807a9d6976b168c09af7c16ee59626449fdfa0011c2c6e299f7f1c4"
-    },
-    {
-      "name": "fancymenu/customization/pause_screen_layout.txt",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__customization__pause_screen_layout.txt",
-      "sha256": "64336f09a3ae792ce111f7518d300832e80cd55fb23275819f29c34ac49f8af7"
-    },
-    {
-      "name": "fancymenu/customization/title_screen_layout.txt",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__customization__title_screen_layout.txt",
-      "sha256": "b5ba530423d3cdae3a8ead784d64b4bc84c8a889c78696bccd7e90681f164749"
-    },
-    {
-      "name": "fancymenu/layout_editor/widgets/element_layer_control.lewidget",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__layout_editor__widgets__element_layer_control.lewidget",
-      "sha256": "051d700ea7ff1bd626063d60f9a9cd65a0af1fed5903706d1e70fce20bcb2495"
-    },
-    {
-      "name": "fancymenu/ui_themes/cherry_blossom.json",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__ui_themes__cherry_blossom.json",
-      "sha256": "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
-    },
-    {
-      "name": "fancymenu/ui_themes/cozy_campfire.json",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__ui_themes__cozy_campfire.json",
-      "sha256": "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
-    },
-    {
-      "name": "fancymenu/ui_themes/dark.json",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__ui_themes__dark.json",
-      "sha256": "01e2a3b5d250c0259a7f97f0d353785bfeab6d7ee2e147c16bb910f1d23e9498"
-    },
-    {
-      "name": "fancymenu/ui_themes/dark_high_contrast.json",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__ui_themes__dark_high_contrast.json",
-      "sha256": "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
-    },
-    {
-      "name": "fancymenu/ui_themes/light.json",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__ui_themes__light.json",
-      "sha256": "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
-    },
-    {
-      "name": "fancymenu/ui_themes/light_high_contrast.json",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__ui_themes__light_high_contrast.json",
-      "sha256": "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
-    },
-    {
-      "name": "fancymenu/ui_themes/pumpkin_soup.json",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__ui_themes__pumpkin_soup.json",
-      "sha256": "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
-    },
-    {
-      "name": "fancymenu/ui_themes/purple_void.json",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__ui_themes__purple_void.json",
-      "sha256": "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
-    },
-    {
-      "name": "fancymenu/ui_themes/spooky_season.json",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/fancymenu__ui_themes__spooky_season.json",
-      "sha256": "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
+      "name": "cameraoverhaul.toml",
+      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/cameraoverhaul.toml",
+      "sha256": "f06739b335abb550670dc6454d6d9abb0225b58c96f338be16a4ef735d3bc0ee"
     }
   ],
   "resourcepacks": [
     {
       "name": "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
-      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/-1.21.2%20Fresh%20Moves%20v3.1%20%28With%20Animated%20Eyes%29.zip",
+      "url": "https://github.com/uki27/vertex-mods/releases/download/v0.1/-1.21.2_Fresh_Moves_v3.1_%28With_Animated_Eyes%29.zip",
       "sha256": "c433f3d831e86faa956836bf327ca00151bd813d1a8ab36aa064d518a58790f7"
     }
   ]
